@@ -12,6 +12,18 @@
     "aperture": "f/4.5"
   },
   {
+    "src": "assets/astrophotography/orion_3.jpeg",
+    "thumbnail": "assets/astrophotography/thumbs/orion_3.webp",
+    "year": 2026,
+    "title": "Orion Nebula + Running Man Nebula + Flame Nebula + Horsehead Nebula + M78 Reflection Nebula",
+    "type": "Nebulas",
+    "iso": "1600",
+    "focal": "100 mm",
+    "integration": "44 minutes",
+    "exposure": "4 seconds",
+    "aperture": "f/5.6"
+  },
+  {
     "src": "assets/astrophotography/orion_2.jpg",
     "thumbnail": "assets/astrophotography/thumbs/orion_2.webp",
     "year": 2026,
