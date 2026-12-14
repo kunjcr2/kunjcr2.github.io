@@ -48,6 +48,18 @@
     "aperture": "f/4.5"
   },
   {
+    "src": "assets/astrophotography/geminid.jpg",
+    "thumbnail": "assets/astrophotography/thumbs/geminid.webp",
+    "year": 2026,
+    "title": "Geminid meteor shower",
+    "type": "Meteor shower",
+    "iso": "1600",
+    "focal": "Null",
+    "integration": "15 seconds",
+    "exposure": "15 seconds",
+    "aperture": "f/5.6"
+  },
+  {
     "src": "assets/astrophotography/tadpole.jpeg",
     "thumbnail": "assets/astrophotography/thumbs/tadpole.webp",
     "year": 2026,
@@ -261,18 +273,6 @@
     "focal": "70 mm",
     "integration": "4 seconds",
     "exposure": "1 hour 58 minutes",
-    "aperture": "f/5.6"
-  },
-  {
-    "src": "assets/astrophotography/geminid.jpg",
-    "thumbnail": "assets/astrophotography/thumbs/geminid.webp",
-    "year": 2026,
-    "title": "Geminid meteor shower",
-    "type": "Meteor shower",
-    "iso": "1600",
-    "focal": "Null",
-    "integration": "15 seconds",
-    "exposure": "15 seconds",
     "aperture": "f/5.6"
   }
 ]
