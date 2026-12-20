@@ -2,4 +2,4 @@ node_modules/
 Complete_LinkedInDataExport_*
 /[Ll]inked[Ii]n.html
 scripts\serve_linkedin.py
-assets\linkedin
+assets/linkedin
