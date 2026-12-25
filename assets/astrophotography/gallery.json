@@ -1,5 +1,17 @@
 [
   {
+    "src": "assets/astrophotography/rossette.jpg",
+    "thumbnail": "assets/astrophotography/thumbs/rossette.webp",
+    "year": 2026,
+    "title": "Rosette Nebula",
+    "type": "Emission nebula",
+    "iso": "ISO 1600",
+    "focal": "100 mm",
+    "integration": "38 minutes",
+    "exposure": "3 seconds",
+    "aperture": "f/4"
+  },
+  {
     "src": "assets/astrophotography/andromeda.jpg",
     "thumbnail": "assets/astrophotography/thumbs/andromeda.webp",
     "year": 2026,
