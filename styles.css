@@ -255,6 +255,10 @@ main {
   border-top: 1px solid var(--rule);
 }
 
+.subsection.two-column {
+  gap: 28px;
+}
+
 .eyebrow {
   margin-bottom: 18px;
   color: var(--muted);
