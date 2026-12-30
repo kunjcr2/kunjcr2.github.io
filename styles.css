@@ -300,22 +300,9 @@ main {
   font-size: 14px;
 }
 
-.dated-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.dated-list li {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 9px;
-}
-
-.dated-list time {
-  flex: 0 0 auto;
+.plain-list time {
   color: var(--muted);
+  white-space: nowrap;
 }
 
 .contact-layout {
@@ -571,10 +558,6 @@ main {
   .skills-grid,
   .photo-grid {
     grid-template-columns: 1fr;
-  }
-
-  .dated-list li {
-    display: block;
   }
 
   .simple-header {
