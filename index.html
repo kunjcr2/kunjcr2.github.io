@@ -16,15 +16,33 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Kunj Shah",
-      "url": "https://kunjcr2.github.io/",
-      "image": "https://kunjcr2.github.io/Kunj.png",
-      "description": "AI engineer and deep learning researcher in San Jose, California",
-      "sameAs": [
-        "https://github.com/kunjcr2",
-        "https://huggingface.co/kunjcr2",
-        "https://www.linkedin.com/in/kunjcr2/"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://kunjcr2.github.io/#website",
+          "url": "https://kunjcr2.github.io/",
+          "name": "Kunj Shah"
+        },
+        {
+          "@type": "ProfilePage",
+          "url": "https://kunjcr2.github.io/",
+          "isPartOf": {
+            "@id": "https://kunjcr2.github.io/#website"
+          },
+          "mainEntity": {
+            "@type": "Person",
+            "@id": "https://kunjcr2.github.io/#person",
+            "name": "Kunj Shah",
+            "url": "https://kunjcr2.github.io/",
+            "image": "https://kunjcr2.github.io/Kunj.png",
+            "description": "AI engineer and deep learning researcher in San Jose, California",
+            "sameAs": [
+              "https://github.com/kunjcr2",
+              "https://huggingface.co/kunjcr2",
+              "https://www.linkedin.com/in/kunjcr2/"
+            ]
+          }
+        }
       ]
     }
   </script>
