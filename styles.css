@@ -140,11 +140,6 @@ main {
   font-size: 14px;
 }
 
-.about {
-  max-width: 720px;
-}
-
-.about p:last-child,
 .job:last-child,
 .project:last-child,
 .model:last-child {
